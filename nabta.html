@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth scroll-pt-24">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nabta brings a little more green into your everyday with indoor plants, thoughtful pots and friendly plant care.">
+  <meta name="theme-color" content="#285535">
+  <title>Nabta | A Little Green, A Better Everyday</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+</head>
+
+<body class="bg-white font-sans text-slate-900 antialiased selection:bg-[#BFD8B9] selection:text-[#193524]">
+
+  <svg xmlns="http://www.w3.org/2000/svg" class="absolute h-0 w-0" aria-hidden="true">
+    <symbol id="leaf" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 3C9 2 3 7 5 14s15 5 15-11Z"/><path d="M3 21 16 8M10 14v-4m0 4h5"/></g></symbol>
+    <symbol id="pot" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14l-2 9H7l-2-9ZM4 9h16v3H4Z"/><path d="M12 9V4m0 3C8 7 7 4 7 2c4 0 5 2 5 5Zm0 0c4 0 5-3 5-5-4 0-5 2-5 5Z"/></g></symbol>
+    <symbol id="drop" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c-2 4-7 8-7 13a7 7 0 0 0 14 0c0-5-5-9-7-13Z"/><path d="M8 15a4 4 0 0 0 4 4"/></g></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m7 12 3 3 7-7"/></g></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></g></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></g></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></g></symbol>
+    <symbol id="clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></g></symbol>
+  </svg>
+
+  <a href="#home" class="sr-only z-50 bg-white p-3 focus:not-sr-only focus:fixed focus:left-4 focus:top-4">Skip to content</a>
+
+  <header class="sticky top-0 z-30 bg-white shadow-sm">
+    <nav class="relative mx-auto flex min-h-[88px] w-full max-w-[1380px] items-center justify-between gap-4 px-5 sm:px-8 lg:min-h-24 lg:px-10" aria-label="Main navigation">
+
+      <a href="#home" class="group flex items-center gap-2 transition-transform duration-500 hover:-translate-y-0.5" aria-label="Nabta home">
+        <svg class="h-9 w-9 text-[#285535] transition-transform duration-500 group-hover:-rotate-12" aria-hidden="true"><use href="#leaf"/></svg>
+        <span class="text-3xl font-bold tracking-tight text-[#285535]">Nabta</span>
+        <span class="hidden rounded-full bg-[#F1F7F0] px-2 py-1 text-xs text-[#285535] sm:inline">Plant Studio</span>
+      </a>
+
+      <input type="checkbox" id="menu-toggle" class="peer hidden">
+      <label for="menu-toggle" class="cursor-pointer rounded-lg border border-slate-200 px-3 py-2 text-sm font-semibold text-[#285535] transition hover:border-[#438052] hover:bg-[#F1F7F0] active:scale-95 md:hidden">Menu</label>
+
+      <div class="absolute left-0 right-0 top-full hidden flex-col gap-2 border-t border-slate-100 bg-white px-5 py-4 shadow-md peer-checked:flex md:static md:flex md:flex-row md:items-center md:gap-7 md:border-0 md:bg-transparent md:p-0 md:shadow-none">
+        <a href="#home" class="relative w-fit py-2 text-base text-slate-600 transition-colors duration-300 hover:text-[#285535] after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-full after:origin-left after:scale-x-0 after:rounded-full after:bg-[#326940] after:transition-transform after:duration-500 hover:after:scale-x-100">Home</a>
+        <a href="#services" class="relative w-fit py-2 text-base text-slate-600 transition-colors duration-300 hover:text-[#285535] after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-full after:origin-left after:scale-x-0 after:rounded-full after:bg-[#326940] after:transition-transform after:duration-500 hover:after:scale-x-100">Services</a>
+        <a href="#plants" class="relative w-fit py-2 text-base text-slate-600 transition-colors duration-300 hover:text-[#285535] after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-full after:origin-left after:scale-x-0 after:rounded-full after:bg-[#326940] after:transition-transform after:duration-500 hover:after:scale-x-100">Our Plants</a>
+        <a href="#team" class="relative w-fit py-2 text-base text-slate-600 transition-colors duration-300 hover:text-[#285535] after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-full after:origin-left after:scale-x-0 after:rounded-full after:bg-[#326940] after:transition-transform after:duration-500 hover:after:scale-x-100">Our Team</a>
+        <a href="#contact" class="relative w-fit py-2 text-base text-slate-600 transition-colors duration-300 hover:text-[#285535] after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-full after:origin-left after:scale-x-0 after:rounded-full after:bg-[#326940] after:transition-transform after:duration-500 hover:after:scale-x-100">Contact Us</a>
+      </div>
+
+      <a href="#contact" class="relative hidden min-h-[52px] items-center justify-center overflow-hidden rounded-lg bg-[#285535] px-6 py-3.5 text-base font-semibold text-white shadow-sm transition duration-500 before:pointer-events-none before:absolute before:inset-0 before:-translate-x-full before:bg-gradient-to-r before:from-transparent before:via-white/25 before:to-transparent before:transition-transform before:duration-700 hover:-translate-y-1 hover:bg-[#21452D] hover:shadow-xl hover:before:translate-x-full active:translate-y-0 lg:inline-flex">Find Your Green</a>
+
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="home" class="bg-gradient-to-br from-[#F1F7F0] via-white to-stone-50">
+      <div class="mx-auto grid min-h-[680px] w-full max-w-[1380px] items-center gap-14 px-5 py-20 sm:px-8 md:grid-cols-2 md:gap-12 md:py-24 lg:px-10">
+
+        <div>
+          <h1 class="text-[40px] font-bold leading-[1.12] tracking-tight sm:text-5xl xl:text-[56px]">
+            A Little <span class="text-[#285535]">Green</span><br>
+            Makes a Big Difference
+          </h1>
+
+          <p class="mt-6 max-w-xl text-base leading-8 text-slate-600 lg:text-lg">
+            Bring life to your space with beautiful indoor plants, thoughtful pots, and simple care that helps you grow with confidence.
+          </p>
+
+          <ul class="mt-7 flex flex-wrap gap-x-5 gap-y-3 text-sm text-slate-600" aria-label="Why choose Nabta">
+            <li class="flex items-center gap-1.5 transition duration-300 hover:translate-x-1"><svg class="h-[18px] w-[18px] text-[#326940]" aria-hidden="true"><use href="#check"/></svg>Thoughtful Selection</li>
+            <li class="flex items-center gap-1.5 transition duration-300 hover:translate-x-1"><svg class="h-[18px] w-[18px] text-[#326940]" aria-hidden="true"><use href="#check"/></svg>Greener Spaces</li>
+            <li class="flex items-center gap-1.5 transition duration-300 hover:translate-x-1"><svg class="h-[18px] w-[18px] text-[#326940]" aria-hidden="true"><use href="#check"/></svg>Friendly Support</li>
+          </ul>
+
+          <div class="mt-7 flex flex-wrap gap-3">
+            <a href="#plants" class="group relative inline-flex min-h-[52px] items-center justify-center gap-3 overflow-hidden rounded-lg bg-[#285535] px-6 py-3.5 text-base font-semibold text-white shadow-sm transition duration-500 before:pointer-events-none before:absolute before:inset-0 before:-translate-x-full before:bg-gradient-to-r before:from-transparent before:via-white/25 before:to-transparent before:transition-transform before:duration-700 hover:-translate-y-1 hover:bg-[#21452D] hover:shadow-xl hover:before:translate-x-full active:translate-y-0">
+              Find Your Plant<svg class="h-4 w-4 transition-transform duration-500 group-hover:translate-x-1" aria-hidden="true"><use href="#arrow"/></svg>
+            </a>
+            <a href="#services" class="inline-flex min-h-[52px] items-center justify-center gap-3 rounded-lg border border-slate-200 bg-white px-6 py-3.5 text-base font-semibold text-slate-800 transition duration-500 hover:-translate-y-1 hover:border-[#438052] hover:bg-[#F1F7F0] hover:shadow-md active:translate-y-0">
+              Meet Nabta
+            </a>
+          </div>
+        </div>
+
+        <div class="group relative mx-2 md:mx-0">
+          <div class="relative flex aspect-[1.7/1] items-center justify-center overflow-hidden rounded-xl bg-gradient-to-br from-[#438052] to-[#BFD8B9] shadow-xl transition duration-700 group-hover:-translate-y-2 group-hover:shadow-2xl">
+            <div class="absolute -left-7 bottom-3 h-28 w-28 rounded-full bg-white/15 transition-transform duration-700 group-hover:translate-x-4 group-hover:scale-110"></div>
+            <div class="absolute right-7 top-5 h-20 w-20 rounded-full bg-white/20 transition-transform duration-700 group-hover:-translate-x-4 group-hover:scale-125"></div>
+            <img src="images/hero-botanical.png" alt="Leafy indoor plants in off-white pots beside a sunlit window" width="1635" height="962" class="h-full w-full object-cover transition duration-700 group-hover:scale-105" loading="eager" decoding="async">
+          </div>
+
+          <div class="absolute -bottom-5 -left-3 flex items-center gap-3 rounded-xl bg-white px-5 py-4 shadow-lg transition-transform duration-500 group-hover:translate-x-1 sm:-left-5">
+            <span class="rounded-full bg-[#F1F7F0] p-2 text-[#285535]"><svg class="h-5 w-5" aria-hidden="true"><use href="#leaf"/></svg></span>
+            <div>
+              <p class="text-xs uppercase tracking-wide text-slate-500">Happy Plant Parents</p>
+              <p class="mt-1 text-2xl font-bold">+500</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="services" class="bg-white py-16 sm:py-20">
+      <div class="mx-auto w-full max-w-[1380px] px-5 sm:px-8 lg:px-10">
+
+        <h2 class="text-center text-3xl font-bold tracking-tight sm:text-4xl lg:text-[42px] lg:leading-tight">A Greener Space Starts Here</h2>
+        <p class="mx-auto mt-4 max-w-2xl text-center text-base leading-7 text-slate-500 lg:text-lg lg:leading-8">From your first plant to your favorite corner, we make room for a little more green.</p>
+
+        <div id="plants" class="mt-10 grid gap-6 md:grid-cols-3">
+
+          <article class="group rounded-xl border border-slate-200 bg-white p-7 text-left transition duration-500 hover:-translate-y-2 hover:border-[#438052] hover:bg-[#F1F7F0]/75 hover:saturate-[1.12] hover:shadow-[0_18px_40px_rgba(20,53,31,0.14)] lg:p-8">
+            <span class="inline-flex rounded-lg bg-[#F1F7F0] p-3 text-[#285535] transition duration-500 group-hover:-rotate-6 group-hover:scale-110 group-hover:bg-[#285535] group-hover:text-white"><svg class="h-7 w-7" aria-hidden="true"><use href="#leaf"/></svg></span>
+            <h3 class="mt-6 text-2xl font-bold">Indoor Plants</h3>
+            <p class="mt-4 text-base leading-7 text-slate-500">A fresh companion for every room, with leafy shapes that make your space feel alive.</p>
+            <ul class="mt-5 space-y-2 text-sm leading-6 text-slate-600">
+              <li class="flex gap-2 transition duration-500 group-hover:translate-x-1"><span class="text-[#326940]" aria-hidden="true">&#10003;</span>Statement leaves</li>
+              <li class="flex gap-2 transition delay-75 duration-500 group-hover:translate-x-1"><span class="text-[#326940]" aria-hidden="true">&#10003;</span>Desk-sized favorites</li>
+              <li class="flex gap-2 transition delay-100 duration-500 group-hover:translate-x-1"><span class="text-[#326940]" aria-hidden="true">&#10003;</span>Thoughtfully selected</li>
+            </ul>
+          </article>
+
+          <article class="group rounded-xl border border-slate-200 bg-white p-7 text-left transition duration-500 hover:-translate-y-2 hover:border-amber-700 hover:bg-orange-50/75 hover:saturate-[1.12] hover:shadow-[0_18px_40px_rgba(20,53,31,0.14)] lg:p-8">
+            <span class="inline-flex rounded-lg bg-orange-50 p-3 text-amber-800 transition duration-500 group-hover:-rotate-6 group-hover:scale-110 group-hover:bg-amber-800 group-hover:text-white"><svg class="h-7 w-7" aria-hidden="true"><use href="#pot"/></svg></span>
+            <h3 class="mt-6 text-2xl font-bold">Pots &amp; Planters</h3>
+            <p class="mt-4 text-base leading-7 text-slate-500">Earthy colors and simple forms, made to give every plant a place that feels like home.</p>
+            <ul class="mt-5 space-y-2 text-sm leading-6 text-slate-600">
+              <li class="flex gap-2 transition duration-500 group-hover:translate-x-1"><span class="text-[#326940]" aria-hidden="true">&#10003;</span>Natural finishes</li>
+              <li class="flex gap-2 transition delay-75 duration-500 group-hover:translate-x-1"><span class="text-[#326940]" aria-hidden="true">&#10003;</span>Sizes for every corner</li>
+              <li class="flex gap-2 transition delay-100 duration-500 group-hover:translate-x-1"><span class="text-[#326940]" aria-hidden="true">&#10003;</span>Easy-to-style designs</li>
+            </ul>
+          </article>
+
+          <article class="group rounded-xl border border-slate-200 bg-white p-7 text-left transition duration-500 hover:-translate-y-2 hover:border-teal-700 hover:bg-teal-50/75 hover:saturate-[1.12] hover:shadow-[0_18px_40px_rgba(20,53,31,0.14)] lg:p-8">
+            <span class="inline-flex rounded-lg bg-teal-50 p-3 text-teal-800 transition duration-500 group-hover:-rotate-6 group-hover:scale-110 group-hover:bg-teal-800 group-hover:text-white"><svg class="h-7 w-7" aria-hidden="true"><use href="#drop"/></svg></span>
+            <h3 class="mt-6 text-2xl font-bold">Plant Care &amp; Styling</h3>
+            <p class="mt-4 text-base leading-7 text-slate-500">A friendly starting point for choosing your plants and finding their place in your everyday.</p>
+            <ul class="mt-5 space-y-2 text-sm leading-6 text-slate-600">
+              <li class="flex gap-2 transition duration-500 group-hover:translate-x-1"><span class="text-[#326940]" aria-hidden="true">&#10003;</span>Space-friendly choices</li>
+              <li class="flex gap-2 transition delay-75 duration-500 group-hover:translate-x-1"><span class="text-[#326940]" aria-hidden="true">&#10003;</span>Plant-specific care notes</li>
+              <li class="flex gap-2 transition delay-100 duration-500 group-hover:translate-x-1"><span class="text-[#326940]" aria-hidden="true">&#10003;</span>Personal styling ideas</li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="relative overflow-hidden bg-gradient-to-r from-[#326940] to-[#21452D] py-12 text-white" aria-label="Nabta in numbers, illustrative demo figures">
+      <div class="absolute -left-10 -top-12 h-36 w-36 rounded-full bg-white/5" aria-hidden="true"></div>
+      <div class="absolute -bottom-14 -right-5 h-44 w-44 rounded-full bg-white/5" aria-hidden="true"></div>
+
+      <dl class="relative mx-auto grid w-full max-w-[1380px] grid-cols-2 gap-9 px-5 text-center sm:px-8 md:grid-cols-4 lg:px-10">
+        <div class="group rounded-2xl px-2 py-4 transition duration-500 hover:-translate-y-1 hover:bg-white/10">
+          <dt class="text-4xl font-bold transition-transform duration-500 group-hover:scale-110 lg:text-5xl">+500</dt>
+          <dd class="mt-3 text-sm text-[#E1EEDF] lg:text-base">Happy Plant Parents</dd>
+        </div>
+        <div class="group rounded-2xl px-2 py-4 transition duration-500 hover:-translate-y-1 hover:bg-white/10">
+          <dt class="text-4xl font-bold transition-transform duration-500 group-hover:scale-110 lg:text-5xl">+1000</dt>
+          <dd class="mt-3 text-sm text-[#E1EEDF] lg:text-base">Plants Rehomed</dd>
+        </div>
+        <div class="group rounded-2xl px-2 py-4 transition duration-500 hover:-translate-y-1 hover:bg-white/10">
+          <dt class="text-4xl font-bold transition-transform duration-500 group-hover:scale-110 lg:text-5xl">+50</dt>
+          <dd class="mt-3 text-sm text-[#E1EEDF] lg:text-base">Plant Varieties</dd>
+        </div>
+        <div class="group rounded-2xl px-2 py-4 transition duration-500 hover:-translate-y-1 hover:bg-white/10">
+          <dt class="text-4xl font-bold transition-transform duration-500 group-hover:scale-110 lg:text-5xl">+10</dt>
+          <dd class="mt-3 text-sm text-[#E1EEDF] lg:text-base">Years of Growing</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section id="team" class="bg-slate-50 py-16 sm:py-20">
+      <div class="mx-auto w-full max-w-[1380px] px-5 sm:px-8 lg:px-10">
+
+        <h2 class="text-center text-3xl font-bold tracking-tight sm:text-4xl lg:text-[42px] lg:leading-tight">Our Green Team</h2>
+        <p class="mx-auto mt-4 max-w-2xl text-center text-base leading-7 text-slate-500 lg:text-lg lg:leading-8">Meet the people who bring care, creativity, and a love of plants to Nabta.</p>
+
+        <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+
+          <article class="group overflow-hidden rounded-xl bg-white text-center shadow-md transition duration-500 hover:-translate-y-2 hover:shadow-[0_18px_40px_rgba(20,53,31,0.14)]">
+            <div class="relative overflow-hidden bg-[#fbf5e8]">
+              <img src="images/team-emma.png" alt="Faceless illustration of Emma Green holding a monstera leaf" width="1254" height="1254" class="block h-auto w-full object-contain transition duration-700 group-hover:scale-105" loading="lazy" decoding="async">
+              <div class="absolute inset-0 flex items-center justify-center bg-[#193524]/70 p-6 text-sm leading-6 text-white opacity-0 transition-opacity duration-500 group-hover:opacity-100">Emma helps visitors discover the plants and shapes that suit their space.</div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold transition-colors duration-500 group-hover:text-[#285535]">Emma Green</h3>
+              <p class="mt-2 text-sm text-[#285535]">Plant Curator</p>
+              <p class="mt-4 text-sm leading-6 text-slate-500">Finds the right green for every home.</p>
+            </div>
+          </article>
+
+          <article class="group overflow-hidden rounded-xl bg-white text-center shadow-md transition duration-500 hover:-translate-y-2 hover:shadow-[0_18px_40px_rgba(20,53,31,0.14)]">
+            <div class="relative overflow-hidden bg-[#fbf5e8]">
+              <img src="images/team-oliver.png" alt="Faceless illustration of Oliver Reed holding a watering can" width="1254" height="1254" class="block h-auto w-full object-contain transition duration-700 group-hover:scale-105" loading="lazy" decoding="async">
+              <div class="absolute inset-0 flex items-center justify-center bg-[#193524]/70 p-6 text-sm leading-6 text-white opacity-0 transition-opacity duration-500 group-hover:opacity-100">Oliver brings clear, plant-specific care information and friendly support.</div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold transition-colors duration-500 group-hover:text-[#285535]">Oliver Reed</h3>
+              <p class="mt-2 text-sm text-[#285535]">Plant Care Specialist</p>
+              <p class="mt-4 text-sm leading-6 text-slate-500">Makes the growing journey feel simpler.</p>
+            </div>
+          </article>
+
+          <article class="group overflow-hidden rounded-xl bg-white text-center shadow-md transition duration-500 hover:-translate-y-2 hover:shadow-[0_18px_40px_rgba(20,53,31,0.14)]">
+            <div class="relative overflow-hidden bg-[#fbf5e8]">
+              <img src="images/team-maya.png" alt="Faceless illustration of Maya Brooks holding a potted plant" width="1254" height="1254" class="block h-auto w-full object-contain transition duration-700 group-hover:scale-105" loading="lazy" decoding="async">
+              <div class="absolute inset-0 flex items-center justify-center bg-[#193524]/70 p-6 text-sm leading-6 text-white opacity-0 transition-opacity duration-500 group-hover:opacity-100">Maya brings plants, pots, and everyday corners together with a thoughtful eye.</div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold transition-colors duration-500 group-hover:text-[#285535]">Maya Brooks</h3>
+              <p class="mt-2 text-sm text-[#285535]">Space Stylist</p>
+              <p class="mt-4 text-sm leading-6 text-slate-500">Turns everyday corners into green spaces.</p>
+            </div>
+          </article>
+
+          <article class="group overflow-hidden rounded-xl bg-white text-center shadow-md transition duration-500 hover:-translate-y-2 hover:shadow-[0_18px_40px_rgba(20,53,31,0.14)]">
+            <div class="relative overflow-hidden bg-[#fbf5e8]">
+              <img src="images/team-noah.png" alt="Faceless illustration of Noah Woods wearing a headset and holding a potted plant" width="1254" height="1254" class="block h-auto w-full object-contain transition duration-700 group-hover:scale-105" loading="lazy" decoding="async">
+              <div class="absolute inset-0 flex items-center justify-center bg-[#193524]/70 p-6 text-sm leading-6 text-white opacity-0 transition-opacity duration-500 group-hover:opacity-100">Noah is a friendly point of contact for questions, ideas, and first plants.</div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold transition-colors duration-500 group-hover:text-[#285535]">Noah Woods</h3>
+              <p class="mt-2 text-sm text-[#285535]">Customer Care</p>
+              <p class="mt-4 text-sm leading-6 text-slate-500">Here for questions, ideas, and first plants.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="bg-slate-900 pb-6 pt-14 text-white sm:pt-16">
+      <div class="mx-auto w-full max-w-[1380px] px-5 sm:px-8 lg:px-10">
+
+        <div class="grid items-start gap-9 md:grid-cols-2">
+
+          <form action="#" novalidate onsubmit="if (document.getElementById('name').value.trim() === '') { alert('Please enter your full name.'); document.getElementById('name').focus(); return false; } if (document.getElementById('email').value.trim() === '') { alert('Please enter your email address.'); document.getElementById('email').focus(); return false; } if (!document.getElementById('email').validity.valid) { alert('Please enter a valid email address.'); document.getElementById('email').focus(); return false; } if (document.getElementById('message').value.trim() === '') { alert('Please enter your message.'); document.getElementById('message').focus(); return false; }" class="space-y-5 rounded-xl bg-slate-800 p-6 shadow-lg sm:p-8">
+            <h2 class="pb-1 text-2xl font-bold">Contact Us</h2>
+            <div>
+              <label for="name" class="sr-only">Full name</label>
+              <input id="name" name="name" type="text" placeholder="Full name" autocomplete="name" maxlength="80" required class="min-h-[52px] w-full rounded-lg border border-slate-600 bg-slate-700 px-4 py-3.5 text-base text-white transition duration-300 placeholder:text-slate-400 hover:border-[#BFD8B9]/60 focus:border-[#BFD8B9] focus:outline-none focus:ring-2 focus:ring-[#BFD8B9]">
+            </div>
+            <div>
+              <label for="email" class="sr-only">Email address</label>
+              <input id="email" name="email" type="email" placeholder="Email address" autocomplete="email" maxlength="160" required class="min-h-[52px] w-full rounded-lg border border-slate-600 bg-slate-700 px-4 py-3.5 text-base text-white transition duration-300 placeholder:text-slate-400 hover:border-[#BFD8B9]/60 focus:border-[#BFD8B9] focus:outline-none focus:ring-2 focus:ring-[#BFD8B9]">
+            </div>
+            <div>
+              <label for="message" class="sr-only">Your message</label>
+              <textarea id="message" name="message" placeholder="Your message" maxlength="1500" required class="min-h-32 w-full resize-y rounded-lg border border-slate-600 bg-slate-700 px-4 py-3.5 text-base text-white transition duration-300 placeholder:text-slate-400 hover:border-[#BFD8B9]/60 focus:border-[#BFD8B9] focus:outline-none focus:ring-2 focus:ring-[#BFD8B9]"></textarea>
+            </div>
+            <button type="submit" class="relative inline-flex min-h-[52px] w-full items-center justify-center overflow-hidden rounded-lg bg-[#326940] px-6 py-3.5 text-base font-semibold text-white shadow-sm transition duration-500 before:pointer-events-none before:absolute before:inset-0 before:-translate-x-full before:bg-gradient-to-r before:from-transparent before:via-white/25 before:to-transparent before:transition-transform before:duration-700 hover:-translate-y-1 hover:bg-[#438052] hover:shadow-xl hover:before:translate-x-full active:translate-y-0">Send Message</button>
+          </form>
+
+          <div>
+            <h2 class="text-2xl font-bold">Contact Information</h2>
+
+            <ul class="mt-5 space-y-2 text-base">
+              <li class="group -ml-3 flex items-center gap-4 rounded-lg p-3 transition duration-500 hover:translate-x-1 hover:bg-slate-800">
+                <span class="rounded-lg bg-[#193524] p-2 text-[#BFD8B9] transition duration-500 group-hover:-rotate-6 group-hover:bg-[#326940] group-hover:text-white"><svg class="h-5 w-5" aria-hidden="true"><use href="#pin"/></svg></span>
+                <div><p class="text-sm text-slate-400">Our Studio</p><p class="mt-1">An online home for greener spaces</p></div>
+              </li>
+              <li class="group -ml-3 flex items-center gap-4 rounded-lg p-3 transition duration-500 hover:translate-x-1 hover:bg-slate-800">
+                <span class="rounded-lg bg-[#193524] p-2 text-[#BFD8B9] transition duration-500 group-hover:-rotate-6 group-hover:bg-[#326940] group-hover:text-white"><svg class="h-5 w-5" aria-hidden="true"><use href="#clock"/></svg></span>
+                <div><p class="text-sm text-slate-400">Let's Talk</p><p class="mt-1">Tell us about your space using the form</p></div>
+              </li>
+              <li class="group -ml-3 flex items-center gap-4 rounded-lg p-3 transition duration-500 hover:translate-x-1 hover:bg-slate-800">
+                <span class="rounded-lg bg-[#193524] p-2 text-[#BFD8B9] transition duration-500 group-hover:-rotate-6 group-hover:bg-[#326940] group-hover:text-white"><svg class="h-5 w-5" aria-hidden="true"><use href="#mail"/></svg></span>
+                <div><p class="text-sm text-slate-400">Demo Contact</p><p class="mt-1">Add your business contact details here</p></div>
+              </li>
+            </ul>
+
+            <div class="group mt-7 flex min-h-48 items-center justify-center gap-3 overflow-hidden rounded-xl bg-gradient-to-br from-[#21452D] to-[#438052] p-6 text-[#E1EEDF] transition duration-700 hover:-translate-y-1 hover:shadow-xl hover:shadow-[#193524]/40">
+              <svg class="h-9 w-9 transition-transform duration-700 group-hover:-rotate-12 group-hover:scale-110" aria-hidden="true"><use href="#leaf"/></svg>
+              <p class="text-base">Growing greener spaces, together.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <footer class="mt-12 flex flex-col justify-between gap-4 border-t border-slate-700 pt-6 text-sm text-slate-400 sm:flex-row sm:items-center">
+          <p>&copy; 2026 Nabta. Concept website &mdash; sample team and figures.</p>
+          <div class="flex gap-5">
+            <a href="#plants" class="transition hover:text-white">Our Plants</a>
+            <a href="#contact" class="transition hover:text-white">Contact</a>
+            <a href="#home" class="transition hover:text-white">Back to top &uarr;</a>
+          </div>
+        </footer>
+
+      </div>
+    </section>
+
+  </main>
+
+</body>
+</html>
